@@ -45,6 +45,7 @@ open index.html         # or serve statically; needs a browser wallet
 | Network | MilestoneEscrow | MockUSDG (test token) |
 |---|---|---|
 | Arbitrum Sepolia (421614) | [0x55501CfbD04DA43110a59b792a326f2F929eFE91](https://sepolia.arbiscan.io/address/0x55501CfbD04DA43110a59b792a326f2F929eFE91) | [0x260653ff70b7165f3c6A4911BB9BeE13b8773359](https://sepolia.arbiscan.io/address/0x260653ff70b7165f3c6A4911BB9BeE13b8773359) |
+| Robinhood Chain Testnet (46630) | [0x6290BA9aE17D79E165e1f2D1eE566De63DFB2707](https://explorer.testnet.chain.robinhood.com/address/0x6290BA9aE17D79E165e1f2D1eE566De63DFB2707) | [0x260653ff70b7165f3c6A4911BB9BeE13b8773359](https://explorer.testnet.chain.robinhood.com/address/0x260653ff70b7165f3c6A4911BB9BeE13b8773359) |
 
 Pick the network in the page (or open it with `?chain=robinhood-testnet`); it fills in that network's addresses, and any address typed in the fields overrides them.
 
